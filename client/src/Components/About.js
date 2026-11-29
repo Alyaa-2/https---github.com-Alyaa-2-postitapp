@@ -1,8 +1,8 @@
 const About = () =>{
   return(
     <div>
-        <h1>Anthony123</h1>
-        <h2>66J1234</h2>
+        <h1>Alyaa</h1>
+        <h2>66S216</h2>
     </div>
   );
 }
