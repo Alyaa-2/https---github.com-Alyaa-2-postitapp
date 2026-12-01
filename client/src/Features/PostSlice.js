@@ -26,7 +26,8 @@ export const savePost = createAsyncThunk("posts/savePost", async (postData) => {
 //----thunk for getting all the documents in the collection posts
 export const getPosts = createAsyncThunk("posts/getPosts", async () => {
   try {
-    const response = await axios.get("http://localhost:3001/getPosts");
+   // const response = await axios.get("http://localhost:3001/getPosts");
+     const response = await axios.get(`${ENV.SERVER_URL}/getPosts`);
     return response.data.posts;
     console.log(response);
   } catch (error) {
